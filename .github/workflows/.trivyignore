@@ -1,3 +1,7 @@
 # Dec 2, 2026
 # Issue with libssl3/libcrypto3/openssl
 CVE-2026-124709
+
+# Dec 2, 2026
+# Issue with busybox/busybox-binsh/ssl_client
+CVE-2026-140044
